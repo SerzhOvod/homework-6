@@ -1,0 +1,327 @@
+@import url('reset.css');
+
+/* GLOBAL */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  background: #0c151d;
+  color: #fff;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.container {
+  width: 1230px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.title {
+  font-size: 37px;
+  text-transform: uppercase;
+}
+
+/* HEADER */
+.header {
+  padding: 46px 0 47px;
+}
+
+.header-container {
+}
+
+.header-logo {
+  float: left;
+}
+
+.header-logo,
+.header-link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.header-logo:hover,
+.header-link:hover {
+  color: #24a9eb;
+}
+
+.header-list {
+  float: right;
+  font-size: 0;
+}
+
+.header-item {
+  display: inline-block;
+  font-size: 22px;
+}
+
+.header-item + .header-item {
+  margin-left: 40px;
+}
+
+/* HERO */
+.hero {
+  padding: 50px 0 70px;
+  text-align: center;
+}
+
+.hero-container {
+}
+
+.hero-block {
+}
+
+.hero-block:not(:first-child) {
+  margin-top: 50px;
+}
+
+.hero-data {
+  font-size: 0;
+}
+
+.data-image,
+.data-description {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 22px;
+}
+
+.data-image {
+  height: 205px;
+  overflow: hidden;
+  border: #24a9eb 5px solid;
+  border-radius: 105px;
+}
+
+.data-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.data-description {
+  margin-left: 45px;
+}
+
+.data-title {
+  font-size: 46px;
+  text-transform: capitalize;
+}
+.data-text {
+  margin-top: 16px;
+}
+
+.data-list {
+  margin-top: 12px;
+  font-size: 0;
+}
+
+.data-item {
+  display: inline-block;
+  font-size: 22px;
+}
+
+.data-item + .data-item {
+  margin-left: 26px;
+}
+
+.hero-info {
+}
+
+.info-list {
+  font-size: 0;
+}
+
+.info-item {
+  display: inline-block;
+  font-size: 22px;
+}
+
+.info-item + .info-item {
+  margin-left: 90px;
+}
+
+.info-text:not(:first-child) {
+  margin-top: 12px;
+}
+
+.fz-24 {
+  font-size: 24px;
+}
+
+.hero-button {
+  font-size: 0;
+}
+
+.button-contact {
+  display: inline-block;
+  padding: 24px;
+  width: 290px;
+  font-size: 22px;
+  color: #0c151d;
+  background-color: #24a9eb;
+  vertical-align: middle;
+  border-radius: 10px;
+}
+
+.button-contact:hover {
+  color: #fff;
+  outline: #24a9eb solid 5px;
+  background-color: #0c151d;
+}
+
+.button-contact + .button-contact {
+  margin-left: 40px;
+}
+
+/* PORTFOLIO */
+.portfolio {
+  padding: 50px 0 70px;
+}
+
+.portfolio-title {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.portfolio-cards {
+  margin: 0 -15px;
+}
+
+.portfolio-card {
+  height: 226px;
+  width: 33.33334%;
+  float: left;
+  padding: 0 15px;
+  margin-bottom: 30px;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* ABOUT */
+.about {
+  padding: 40px 0;
+  text-align: center;
+  color: #0c151d;
+  background-color: #24a9eb;
+}
+
+.about-title {
+  margin-bottom: 30px;
+}
+
+.about-text {
+  line-height: 1.5;
+}
+
+/* BLOG */
+.blog {
+  padding: 50px 0;
+}
+
+.blog-container {
+}
+
+.blog-title {
+  margin-bottom: 30px;
+}
+
+.blog-cards {
+}
+
+.blog-card {
+  padding: 30px;
+  background-color: #3d3d3d;
+  border-radius: 16px;
+}
+
+.blog-card + .blog-card {
+  margin-top: 30px;
+}
+
+.card-title {
+  font-size: 42px;
+  line-height: 1.5;
+}
+
+.card-list {
+  margin-top: 15px;
+  font-size: 0;
+}
+
+.card-item {
+  display: inline-block;
+  font-size: 14px;
+}
+
+.card-item:not(:first-child) {
+  margin-left: 15px;
+}
+
+.card-link {
+  padding: 4px 19px 5px;
+  background-color: #24a9eb;
+  border-radius: 14px;
+}
+
+.card-text {
+  margin-top: 30px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.card-footer {
+  margin-top: 31px;
+}
+
+.card-icons {
+  float: left;
+  font-size: 0;
+}
+
+.card-likes {
+}
+
+.card-likes + .card-likes {
+  margin-left: 30px;
+}
+
+.likes-count {
+  margin-left: 10px;
+}
+
+.card-views {
+  float: right;
+  font-size: 0;
+}
+
+.views-count {
+  margin-left: 10px;
+}
+
+.card-likes,
+.likes-img,
+.likes-count,
+.views-text,
+.views-count {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 22px;
+}
+
+/* FOOTER */
+.footer-container {
+  padding: 40px 0;
+}
+.footer-text {
+  text-align: center;
+}
